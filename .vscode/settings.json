@@ -1,15 +1,8 @@
 {
-	"typescript.experimental.useTsgo": true,
-	"editor.defaultFormatter": "esbenp.prettier-vscode",
-	"editor.codeActionsOnSave": {
-		"source.action.useSortedKeys.biome": "explicit",
-		"source.fixAll.biome": "explicit"
-	},
-	"[javascript]": {
-		"editor.defaultFormatter": "biomejs.biome"
-	},
-	"[typescript]": {
-		"editor.defaultFormatter": "biomejs.biome"
-	},
-	"oxc.enable": false
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.oxc": "always"
+  },
+  "js/ts.tsdk.path": "node_modules\\typescript"
 }
